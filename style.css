@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background-color: #f8fafc;
+    color: #1f2937;
+}
+
+.hero {
+    background-color: #0f172a;
+    color: #ffffff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero p {
+    line-height: 1.6;
+}
+
+.about {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.about p {
+    line-height: 1.7;
+}
+
+.cards {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 2px solid #cbd5e1;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 500px;
+    border-radius: 12px;
+    line-height: 1.6;
+}
+
+.contact {
+    background-color: #e5e7eb;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+span {
+    font-weight: bold;
+    color: #0f766e;
+}
